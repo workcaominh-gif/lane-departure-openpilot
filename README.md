@@ -4,7 +4,37 @@ A lane-departure warning (LDW) rule that works from lane geometry only, plus the
 
 ## Demo
 
-![Lane departure on a night highway](media/preview.gif)
+<!-- inline-videos -->
+These play right here on GitHub (smaller copies; the full-quality files are in `media/`).
+
+**drift left** ([full-quality file](media/bench-drift-left.mp4))
+
+https://github.com/user-attachments/assets/47ce1f50-6037-4c6b-8922-acd3e1b3ed5f
+
+**second drift** ([full-quality file](media/bench-drift-left-2.mp4))
+
+https://github.com/user-attachments/assets/c83877fd-5383-42b1-a776-2308d65b36f2
+
+**signalled lane change** ([full-quality file](media/bench-lane-change-silenced.mp4))
+
+https://github.com/user-attachments/assets/31365d7f-3dd9-420a-9297-daafbbc448fe
+
+**slow lane change** ([full-quality file](media/bench-lane-change-slow.mp4))
+
+https://github.com/user-attachments/assets/c0fe4c3b-b61b-4a67-a03b-7c95a9bb4556
+
+**late turn signal** ([full-quality file](media/bench-late-signal.mp4))
+
+https://github.com/user-attachments/assets/e0f349f1-8600-4631-a952-9cd3563a09b6
+
+**night** ([full-quality file](media/bench-night.mp4))
+
+https://github.com/user-attachments/assets/f5847985-63fa-41af-a9fa-1c9910275cab
+
+**rain at night** ([full-quality file](media/bench-rain-night.mp4))
+
+https://github.com/user-attachments/assets/d9aa28ad-9e86-49e1-88bc-805c71e615cc
+
 
 Seven 12-second comma2k19 clips with the rule running are in `media/`: [drift left](media/bench-drift-left.mp4), [second drift](media/bench-drift-left-2.mp4), [signalled lane change](media/bench-lane-change-silenced.mp4), [slow lane change](media/bench-lane-change-slow.mp4), [late turn signal](media/bench-late-signal.mp4), [night](media/bench-night.mp4), [rain at night](media/bench-rain-night.mp4). The Vietnamese drives are third-party videos and are not included.
 
