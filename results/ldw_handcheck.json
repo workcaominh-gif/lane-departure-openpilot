@@ -1,0 +1,155 @@
+{
+ "method": "Four frames per warning (t-1.5, t-0.75, t, t+0.75 s) from edge/ldw/handcheck.py, looked at by eye. drift: the car really moves toward the warned line; lane_change: it crosses into the next lane; false: no real approach (geometry error).",
+ "comma2k19_tuned_outside_signal_windows": {
+  "checked": 4,
+  "of": 4,
+  "drift": 2,
+  "lane_change": 0,
+  "false": 2,
+  "items": [
+   {
+    "segment": "2018-07-27--06-03-57__8",
+    "t": 11.1,
+    "side": "left",
+    "verdict": "false",
+    "why": "rain and glare at night, car centred"
+   },
+   {
+    "segment": "2018-07-27--06-03-57__9",
+    "t": 40.0,
+    "side": "left",
+    "verdict": "drift",
+    "why": "left dashed line moves in toward the car over 2 s"
+   },
+   {
+    "segment": "2018-07-30--13-44-30__11",
+    "t": 50.0,
+    "side": "left",
+    "verdict": "drift",
+    "why": "slight drift left, left line closer in the last frames"
+   },
+   {
+    "segment": "2018-08-10--22-42-26__10",
+    "t": 3.2,
+    "side": "left",
+    "verdict": "false",
+    "why": "night, lines symmetric, no approach"
+   }
+  ]
+ },
+ "comma2k19_initial_config_sample": {
+  "checked": 12,
+  "of": 26,
+  "drift_or_lane_change": 3,
+  "false": 9,
+  "why_false": "lateral-speed noise from frame-to-frame jitter of the fitted lines (rain, night, a curve, a car hiding the left line, an overpass shadow); this is what the smoothing and the 0.4 s persistence of the tuned configuration remove"
+ },
+ "vietnam_sample": {
+  "checked": 14,
+  "of": 14,
+  "drift": 2,
+  "lane_change": 5,
+  "false": 7,
+  "notes": "Without speed and turn signal the 5 lane changes are expected warnings for a phone; 2 of the 7 false ones are in a stop-and-go queue that the 60 km/h gate would silence with GPS speed.",
+  "items": [
+   {
+    "video": "hcm-night",
+    "t": 516.2,
+    "side": "right",
+    "verdict": "false",
+    "why": "curve into an underpass, car stays in lane"
+   },
+   {
+    "video": "hcm-night",
+    "t": 541.2,
+    "side": "right",
+    "verdict": "lane_change",
+    "why": "dashed line passes under the car to the left"
+   },
+   {
+    "video": "hcm-q1-tanbinh",
+    "t": 201.6,
+    "side": "left",
+    "verdict": "lane_change",
+    "why": "moves left around a stopped minibus"
+   },
+   {
+    "video": "hcm-vungtau",
+    "t": 149.6,
+    "side": "right",
+    "verdict": "drift",
+    "why": "right edge line closes in on the highway"
+   },
+   {
+    "video": "hcm-vungtau",
+    "t": 167.4,
+    "side": "left",
+    "verdict": "false",
+    "why": "car stays centred"
+   },
+   {
+    "video": "hcm-vungtau",
+    "t": 423.8,
+    "side": "left",
+    "verdict": "lane_change",
+    "why": "crosses the dashed line to the left"
+   },
+   {
+    "video": "mocbai-hcm",
+    "t": 153.4,
+    "side": "right",
+    "verdict": "lane_change",
+    "why": "moves right across the lane line"
+   },
+   {
+    "video": "mocbai-hcm",
+    "t": 411.8,
+    "side": "right",
+    "verdict": "false",
+    "why": "stop-and-go queue, painted arrows; speed gate would have silenced it"
+   },
+   {
+    "video": "mocbai-hcm",
+    "t": 422.6,
+    "side": "right",
+    "verdict": "false",
+    "why": "same queue"
+   },
+   {
+    "video": "mocbai-hcm",
+    "t": 427.8,
+    "side": "right",
+    "verdict": "lane_change",
+    "why": "changes lane to the right in the queue"
+   },
+   {
+    "video": "mocbai-hcm",
+    "t": 464.8,
+    "side": "right",
+    "verdict": "drift",
+    "why": "drifts toward the right edge line"
+   },
+   {
+    "video": "vn-hw1",
+    "t": 27.6,
+    "side": "right",
+    "verdict": "false",
+    "why": "no approach to a line"
+   },
+   {
+    "video": "vn-hw1",
+    "t": 34.6,
+    "side": "right",
+    "verdict": "false",
+    "why": "no approach to a line"
+   },
+   {
+    "video": "vn-mbtruck",
+    "t": 23.4,
+    "side": "right",
+    "verdict": "false",
+    "why": "wet underpass, walls read as lines"
+   }
+  ]
+ }
+}

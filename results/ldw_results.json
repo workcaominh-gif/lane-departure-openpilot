@@ -1,0 +1,385 @@
+{
+ "config": {
+  "vehicle_half_width_m": 0.9,
+  "camera_offset_m": 0.0,
+  "min_speed_kmh": 60.0,
+  "require_speed": true,
+  "min_confidence": 0.5,
+  "marked_hold_s": 0.5,
+  "earliest_margin_m": 0.5,
+  "tlc_warn_s": 1.0,
+  "min_out_speed_mps": 0.2,
+  "persist_s": 0.4,
+  "clear_hysteresis_m": 0.2,
+  "rearm_margin_m": 0.3,
+  "rearm_s": 1.0,
+  "velocity_window_s": 0.5,
+  "smoothing": 0.4,
+  "max_gap_s": 0.5,
+  "jump_fraction": 0.4,
+  "relocalised_hold_s": 1.0,
+  "lane_change_speed_mps": 0.45,
+  "lane_change_hold_s": 4.0,
+  "width_range_m": [
+   2.4,
+   4.8
+  ]
+ },
+ "initial_config": {
+  "smoothing": 1.0,
+  "earliest_margin_m": 0.75,
+  "min_out_speed_mps": 0.1,
+  "persist_s": 0.2,
+  "lane_change_speed_mps": 0.6
+ },
+ "comma2k19": {
+  "segments": 34,
+  "frames": 20393,
+  "hours_above_min_speed": 0.547,
+  "signalled_lane_changes": 32,
+  "detected_raw": 26,
+  "silenced_default": 27,
+  "tracker_switch_in_window": 28,
+  "warnings_outside_windows": 4,
+  "warnings_in_windows_default": 6,
+  "warnings_with_indicator_input": 4,
+  "suppressed_frames": {
+   "lane_change": 569,
+   "unmarked": 11,
+   "confidence": 64,
+   "speed": 40,
+   "relocalised": 42,
+   "not_rearmed": 27
+  },
+  "crossing_detection_rate": 0.812,
+  "lane_change_silenced_rate": 0.844,
+  "tracker_switch_rate": 0.875,
+  "warnings_outside_per_hour": 7.3
+ },
+ "comma2k19_variants": {
+  "initial / tune": {
+   "segments": 17,
+   "hours_above_min_speed": 0.279,
+   "signalled_lane_changes": 16,
+   "crossing_detection_rate": 0.938,
+   "lane_change_silenced_rate": 0.625,
+   "tracker_switch_rate": 0.938,
+   "warnings_outside_windows": 11,
+   "warnings_outside_per_hour": 39.4
+  },
+  "initial / holdout": {
+   "segments": 17,
+   "hours_above_min_speed": 0.269,
+   "signalled_lane_changes": 16,
+   "crossing_detection_rate": 0.812,
+   "lane_change_silenced_rate": 0.75,
+   "tracker_switch_rate": 0.812,
+   "warnings_outside_windows": 15,
+   "warnings_outside_per_hour": 55.9
+  },
+  "initial / all": {
+   "segments": 34,
+   "hours_above_min_speed": 0.547,
+   "signalled_lane_changes": 32,
+   "crossing_detection_rate": 0.875,
+   "lane_change_silenced_rate": 0.688,
+   "tracker_switch_rate": 0.875,
+   "warnings_outside_windows": 26,
+   "warnings_outside_per_hour": 47.5
+  },
+  "tuned (default) / tune": {
+   "segments": 17,
+   "hours_above_min_speed": 0.279,
+   "signalled_lane_changes": 16,
+   "crossing_detection_rate": 0.938,
+   "lane_change_silenced_rate": 0.812,
+   "tracker_switch_rate": 0.938,
+   "warnings_outside_windows": 2,
+   "warnings_outside_per_hour": 7.2
+  },
+  "tuned (default) / holdout": {
+   "segments": 17,
+   "hours_above_min_speed": 0.269,
+   "signalled_lane_changes": 16,
+   "crossing_detection_rate": 0.688,
+   "lane_change_silenced_rate": 0.875,
+   "tracker_switch_rate": 0.812,
+   "warnings_outside_windows": 2,
+   "warnings_outside_per_hour": 7.4
+  },
+  "tuned (default) / all": {
+   "segments": 34,
+   "hours_above_min_speed": 0.547,
+   "signalled_lane_changes": 32,
+   "crossing_detection_rate": 0.812,
+   "lane_change_silenced_rate": 0.844,
+   "tracker_switch_rate": 0.875,
+   "warnings_outside_windows": 4,
+   "warnings_outside_per_hour": 7.3
+  }
+ },
+ "vietnam": {
+  "per_video": {
+   "hcm-night": {
+    "minutes": 10.0,
+    "warnings": 2,
+    "per_hour": 12.0,
+    "lane_switches": 90,
+    "lane_found_share": 0.61,
+    "suppressed_frames": {
+     "confidence": 43,
+     "unmarked": 12,
+     "lane_change": 136,
+     "relocalised": 11,
+     "not_rearmed": 6
+    }
+   },
+   "hcm-q1-tanbinh": {
+    "minutes": 10.0,
+    "warnings": 1,
+    "per_hour": 6.0,
+    "lane_switches": 108,
+    "lane_found_share": 0.562,
+    "suppressed_frames": {
+     "confidence": 51,
+     "relocalised": 16,
+     "lane_change": 117,
+     "unmarked": 49
+    }
+   },
+   "hcm-vungtau": {
+    "minutes": 10.0,
+    "warnings": 3,
+    "per_hour": 18.0,
+    "lane_switches": 61,
+    "lane_found_share": 0.815,
+    "suppressed_frames": {
+     "lane_change": 110,
+     "confidence": 36,
+     "unmarked": 5,
+     "relocalised": 3,
+     "not_rearmed": 4
+    }
+   },
+   "mocbai-hcm": {
+    "minutes": 10.0,
+    "warnings": 5,
+    "per_hour": 30.0,
+    "lane_switches": 32,
+    "lane_found_share": 0.68,
+    "suppressed_frames": {
+     "confidence": 20,
+     "relocalised": 5,
+     "lane_change": 78,
+     "unmarked": 12,
+     "not_rearmed": 6
+    }
+   },
+   "vn-city": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 2,
+    "lane_found_share": 0.887,
+    "suppressed_frames": {
+     "lane_change": 16,
+     "confidence": 2
+    }
+   },
+   "vn-hw1": {
+    "minutes": 1.0,
+    "warnings": 2,
+    "per_hour": 120.0,
+    "lane_switches": 3,
+    "lane_found_share": 0.903,
+    "suppressed_frames": {
+     "lane_change": 24,
+     "confidence": 10
+    }
+   },
+   "vn-hw272": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 4,
+    "lane_found_share": 0.937,
+    "suppressed_frames": {
+     "lane_change": 12,
+     "confidence": 1,
+     "relocalised": 1
+    }
+   },
+   "vn-mbbus": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 4,
+    "lane_found_share": 0.107,
+    "suppressed_frames": {
+     "unmarked": 4,
+     "confidence": 5
+    }
+   },
+   "vn-mbswarm": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 24,
+    "lane_found_share": 0.653,
+    "suppressed_frames": {
+     "lane_change": 23,
+     "confidence": 6,
+     "relocalised": 7,
+     "unmarked": 4
+    }
+   },
+   "vn-mbtruck": {
+    "minutes": 1.0,
+    "warnings": 1,
+    "per_hour": 60.0,
+    "lane_switches": 9,
+    "lane_found_share": 0.537,
+    "suppressed_frames": {
+     "unmarked": 17,
+     "confidence": 10,
+     "lane_change": 4
+    }
+   },
+   "vn-mbtunnel": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 1,
+    "lane_found_share": 0.307,
+    "suppressed_frames": {
+     "unmarked": 10,
+     "confidence": 1
+    }
+   },
+   "vn-nbridge": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 0,
+    "lane_found_share": 0.967,
+    "suppressed_frames": {
+     "lane_change": 3,
+     "confidence": 2
+    }
+   },
+   "vn-ncity": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 7,
+    "lane_found_share": 0.66,
+    "suppressed_frames": {
+     "confidence": 9,
+     "lane_change": 17,
+     "unmarked": 3,
+     "relocalised": 1
+    }
+   },
+   "vn-ngarage": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 15,
+    "lane_found_share": 0.05,
+    "suppressed_frames": {
+     "confidence": 5,
+     "unmarked": 1
+    }
+   },
+   "vn-nlights": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 2,
+    "lane_found_share": 0.917,
+    "suppressed_frames": {
+     "confidence": 4,
+     "lane_change": 17
+    }
+   },
+   "vn-q1bikes": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 0,
+    "lane_found_share": 0.83,
+    "suppressed_frames": {
+     "unmarked": 4,
+     "confidence": 2,
+     "lane_change": 16
+    }
+   },
+   "vn-q1cross": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 4,
+    "lane_found_share": 0.113,
+    "suppressed_frames": {
+     "confidence": 2
+    }
+   },
+   "vn-q1light": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 3,
+    "lane_found_share": 0.453,
+    "suppressed_frames": {
+     "unmarked": 4,
+     "lane_change": 9,
+     "confidence": 1
+    }
+   },
+   "vn-q1street": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 6,
+    "lane_found_share": 0.41,
+    "suppressed_frames": {
+     "lane_change": 12,
+     "confidence": 4,
+     "relocalised": 1
+    }
+   },
+   "vn-rain": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 2,
+    "lane_found_share": 0.78,
+    "suppressed_frames": {
+     "lane_change": 10,
+     "confidence": 4
+    }
+   },
+   "vn-wet": {
+    "minutes": 1.0,
+    "warnings": 0,
+    "per_hour": 0.0,
+    "lane_switches": 4,
+    "lane_found_share": 0.427,
+    "suppressed_frames": {
+     "confidence": 6,
+     "lane_change": 10,
+     "unmarked": 4
+    }
+   }
+  },
+  "total": {
+   "hours": 0.95,
+   "warnings": 14,
+   "per_hour": 14.7
+  }
+ },
+ "windows_s": {
+  "before_signal": 2.0,
+  "after_signal": 6.0
+ }
+}
