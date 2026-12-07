@@ -1,0 +1,1 @@
+# none: the cloud-drive index of 7 Dec has no lane-departure or openpilot-ribbon video on comma2k19 or the owner's own drives (the 2-D ribbon HUD videos there come from the multi-head model, not from this rule); the seven local comma2k19 clips in media/ are the demo.

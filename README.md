@@ -56,8 +56,10 @@ The decision rule and its tests need only Python 3 and pytest:
 
 ```bash
 pip install pytest==9.2.0
-scripts/run_tests.sh                 # 12 tests, synthetic lane geometry
+scripts/run_tests.sh                 # 12 tests, synthetic lane geometry; prints "12 passed"
 ```
+
+Checked on 7 December 2026 in a clean shell (Python 3.11): 12 passed in under a second, and `python3 -m edge.ldw.evaluate --help` and `python3 -m edge.ldw.fetch_comma2k19 --help` start. The full evaluation below was not re-run (see the note after it).
 
 The full evaluation needs Docker, ffmpeg, a TwinLiteNet+ checkout with weights (see `release/CHECKPOINTS.md`) and the comma2k19 files:
 
@@ -74,7 +76,7 @@ python3 -m edge.ldw.evaluate                                     # scores
 
 ## Checkpoints
 
-None of our own. See `release/CHECKPOINTS.md`.
+None of our own: this project trains nothing, so the GitHub Release [v1.0](https://github.com/workcaominh-gif/lane-departure-openpilot/releases/tag/v1.0) has no weight assets. The lane network is TwinLiteNet+ with its published BDD100K weights (see `release/CHECKPOINTS.md`).
 
 ## Data and licences
 
